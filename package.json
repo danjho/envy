@@ -9,6 +9,7 @@
     "dev": "tsx bin/envy.ts",
     "build": "tsc -p tsconfig.build.json",
     "test": "jest",
+    "test:coverage": "jest --coverage",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

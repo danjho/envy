@@ -1,0 +1,5 @@
+name: deps_both
+version: 1.0.0
+
+dependencies:
+  dio: 5.4.3+1

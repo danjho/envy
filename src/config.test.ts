@@ -1,7 +1,7 @@
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
-import { writeConfig, loadConfig } from '../src/config';
+import { writeConfig, loadConfig } from './config';
 
 describe('config', () => {
   let tmpDir: string;
@@ -42,5 +42,16 @@ describe('config', () => {
 
   it('throws when config file does not exist', () => {
     expect(() => loadConfig(tmpDir)).toThrow('envy.config.yaml not found');
+  });
+
+  it('throws when called with default cwd (no config in process.cwd())', () => {
+    // Temporarily switch cwd to a directory without an envy.config.yaml
+    const original = process.cwd();
+    process.chdir(os.tmpdir());
+    try {
+      expect(() => loadConfig()).toThrow('envy.config.yaml not found');
+    } finally {
+      process.chdir(original);
+    }
   });
 });
