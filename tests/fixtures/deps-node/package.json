@@ -1,0 +1,13 @@
+{
+  "name": "company-deps",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "18.3.1",
+    "lodash": "4.17.21",
+    "axios": "1.7.2"
+  },
+  "devDependencies": {
+    "typescript": "5.4.2",
+    "eslint": "8.57.0"
+  }
+}

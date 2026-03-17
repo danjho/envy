@@ -1,0 +1,37 @@
+{
+  "name": "envy",
+  "version": "0.1.0",
+  "description": "CLI for managing third-party package versions across multi-repo projects",
+  "bin": {
+    "envy": "./dist/bin/envy.js"
+  },
+  "scripts": {
+    "dev": "tsx bin/envy.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.3.2",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "execa": "^5.1.1",
+    "js-yaml": "^4.1.0",
+    "ora": "^5.4.1",
+    "simple-git": "^3.25.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.5.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
