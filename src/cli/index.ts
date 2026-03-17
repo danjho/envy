@@ -4,6 +4,7 @@ import { addCommand } from './commands/add';
 import { checkCommand } from './commands/check';
 import { updateCommand } from './commands/update';
 import { auditCommand } from './commands/audit';
+import { listCommand } from './commands/list';
 
 export function buildProgram(): Command {
   const program = new Command()
@@ -16,6 +17,7 @@ export function buildProgram(): Command {
   program.addCommand(checkCommand);
   program.addCommand(updateCommand);
   program.addCommand(auditCommand);
+  program.addCommand(listCommand);
 
   return program;
 }
