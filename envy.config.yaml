@@ -1,0 +1,6 @@
+version: 1
+technology: flutter
+repository:
+  type: git
+  url: git@bitbucket.org:danjho/flutter-lib-dependencies.git
+strict: false
