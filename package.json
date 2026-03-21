@@ -1,7 +1,28 @@
 {
-  "name": "envy",
+  "name": "@danjho/envy",
   "version": "0.1.0",
   "description": "CLI for managing third-party package versions across multi-repo projects",
+  "license": "MIT",
+  "author": "Dan Jhonatan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danjho/envy"
+  },
+  "homepage": "https://github.com/danjho/envy",
+  "bugs": {
+    "url": "https://github.com/danjho/envy/issues"
+  },
+  "keywords": [
+    "envy",
+    "cli",
+    "multi-repo",
+    "flutter",
+    "nodejs",
+    "dependency management"
+  ],
+  "files": [
+    "dist/"
+  ],
   "bin": {
     "envy": "./dist/bin/envy.js"
   },

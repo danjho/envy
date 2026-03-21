@@ -1,0 +1,22 @@
+# Source
+src/
+bin/
+
+# Tests
+**/__tests__/
+**/*.test.ts
+**/*.spec.ts
+
+# TypeScript config
+tsconfig.json
+tsconfig.build.json
+
+# Dev files
+.github/
+.gitignore
+post.md
+post-image.svg
+
+# Misc
+node_modules/
+coverage/

@@ -14,7 +14,7 @@
 ## Installation
 
 ```bash
-npm install -g envy
+npm install -g @danjho/envy
 ```
 
 ## Getting started
